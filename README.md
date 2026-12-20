@@ -1,4 +1,9 @@
 <div align="center">
+  <p>
+    <strong>🇹🇭 ภาษาไทย</strong> &nbsp;|&nbsp;
+    <a href="README.en.md">🇺🇸 English</a>
+  </p>
+
   <img src="app/app_logo.png" alt="DG-LAB TH Community Logo" width="120" />
   <h1>DG-LAB TH Community for Windows (v1.0)</h1>
   <p><strong>โปรแกรมเดสก์ท็อป Windows (Python 3.13 + PySide6) อิสระโดยชุมชนสำหรับควบคุม COYOTE 3.0 และอุปกรณ์เสริม</strong><br/>
@@ -7,6 +12,9 @@
   <p>
     <a href="https://github.com/jeerasak-dit/DG-LAB-TH-Community-Windows/releases/latest">
       <img src="https://img.shields.io/badge/Download-Windows%20EXE%20v1.0-0d9488?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE v1.0" />
+    </a>
+    <a href="https://github.com/jeerasak-dit/DG-LAB-TH-Community">
+      <img src="https://img.shields.io/badge/Android-APK%20Version-15803d?style=for-the-badge&logo=android&logoColor=white" alt="Android Version" />
     </a>
     <a href="LICENSE">
       <img src="https://img.shields.io/badge/License-GPL%20v3.0-blue?style=for-the-badge" alt="GNU GPL v3.0" />
